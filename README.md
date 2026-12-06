@@ -1,1 +1,0 @@
-# coopergreystock-rgb.github.io.
